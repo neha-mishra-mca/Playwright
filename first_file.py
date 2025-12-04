@@ -3,8 +3,8 @@ from playwright.sync_api import sync_playwright
 with sync_playwright() as p:
     browser = p.firefox.launch(headless=False)
     page = browser.new_page()
-    page.goto("https://firefox.com")
-    print(page.title())
+    page.goto("https://playwright.dev/")
+    page.screenshot(path="example.png")
     browser.close()
 
 
